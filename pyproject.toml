@@ -1,0 +1,19 @@
+[project]
+name = "xai-agent"
+version = "0.1.0"
+description = "xAI Agent using LangGraph + LiteLLM with Grok"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-core>=0.3.0",
+    "langchain-litellm>=0.3.0",
+    "langgraph>=0.2.0",
+    "litellm>=1.50.0",
+    "google-search-results>=2.4.0",
+    "requests>=2.31.0",
+    "pydantic>=2.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
